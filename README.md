@@ -51,3 +51,6 @@ To demonstrate practical Excel data-cleaning skills for beginner-level freelance
 ##-✍️✍️
 AUTHOR :-
 HITESH CHAUDHARY
+
+## 📸 Dashboard Preview
+![Excel Dashboard](dashboard.png)
